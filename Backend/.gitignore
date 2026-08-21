@@ -1,0 +1,16 @@
+PORT=3000
+.env
+node_modules
+.env
+
+# Dependencies
+node_modules/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
